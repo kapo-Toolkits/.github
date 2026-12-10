@@ -39,6 +39,20 @@ URL-ისა და ტექსტის დეკოდირება და
 
 [გახსნა · Open](https://kapo-toolkits.github.io/stash/) · `MkDocs`
 
+### 📦 [shipping-label](https://github.com/kapo-Toolkits/shipping-label)
+
+საფოსტო ეტიკეტის გენერატორი შტრიხკოდითა და QR კოდით, A5/A4 ბეჭდვისთვის. მონაცემები მოწყობილობიდან არ გადის.
+<br><sub>Printable A5/A4 shipping labels with a Code128 barcode and QR; no data leaves your device.</sub>
+
+[გახსნა · Open](https://kapo-toolkits.github.io/shipping-label/) · `JavaScript` · MIT
+
+### 🔳 [static-qr-generator](https://github.com/kapo-Toolkits/static-qr-generator)
+
+სტატიკური QR კოდები, რომლებსაც ვადა არ გასდის: PNG/SVG/PDF, ფერები, ლოგო, CSV-დან სერიულად.
+<br><sub>Static QR codes that never expire: PNG/SVG/PDF, colours, logo, batch from CSV.</sub>
+
+`Python` · `CLI + GUI` · MIT
+
 ---
 
 🗺️ GIS კურსები ქართულად · GIS courses in Georgian: **[GIS-Edu-Georgia](https://github.com/GIS-Edu-Georgia)**
