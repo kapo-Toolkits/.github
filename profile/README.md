@@ -32,6 +32,13 @@ URL-ისა და ტექსტის დეკოდირება და
 
 [გახსნა · Open](https://kapo-toolkits.github.io/URL-Decoder/) · `JavaScript` · MIT
 
+### 📚 [stash](https://github.com/kapo-Toolkits/stash)
+
+ბმულები, ჯგუფები და საინტერესო მასალები ერთ ადგილას.
+<br><sub>Links, groups and useful material in one place.</sub>
+
+[გახსნა · Open](https://kapo-toolkits.github.io/stash/) · `MkDocs`
+
 ---
 
 🗺️ GIS კურსები ქართულად · GIS courses in Georgian: **[GIS-Edu-Georgia](https://github.com/GIS-Edu-Georgia)**
