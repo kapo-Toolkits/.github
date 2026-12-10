@@ -25,6 +25,13 @@ Linux-ის ხელსაწყოები ფანჯრითა და �
 
 [ვებ-აპი · Web app](https://text.qgis.ge/) · [Android APK](https://github.com/kapo-Toolkits/crypto_note/releases/latest)
 
+### 🔗 [URL-Decoder](https://github.com/kapo-Toolkits/URL-Decoder)
+
+URL-ისა და ტექსტის დეკოდირება და ენკოდირება. ყველაფერი ბრაუზერში მუშავდება.
+<br><sub>Decode and encode URLs and text; everything runs in your browser.</sub>
+
+[გახსნა · Open](https://kapo-toolkits.github.io/URL-Decoder/) · `JavaScript` · MIT
+
 ---
 
 🗺️ GIS კურსები ქართულად · GIS courses in Georgian: **[GIS-Edu-Georgia](https://github.com/GIS-Edu-Georgia)**
