@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="kapo-Toolkits: small practical tools">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <g font-family="'Segoe UI','Noto Sans','Noto Sans Georgian',Helvetica,Arial,sans-serif">
+    <text x="64" y="128" font-size="64" font-weight="700" fill="#ffffff">kapo-Toolkits</text>
+    <text x="66" y="184" font-size="24" fill="#bfdbfe">პრაქტიკული ხელსაწყოები კონკრეტული ამოცანებისთვის</text>
+    <text x="66" y="224" font-size="22" fill="#93c5fd">Small, practical tools that solve specific problems</text>
+  </g>
+  <g transform="translate(930 66)">
+    <rect width="206" height="168" rx="14" fill="#020617" opacity="0.7"/>
+    <circle cx="24" cy="24" r="6" fill="#f87171"/><circle cx="44" cy="24" r="6" fill="#fbbf24"/><circle cx="64" cy="24" r="6" fill="#4ade80"/>
+    <g font-family="'DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="20">
+      <text x="22" y="72" fill="#4ade80">$ <tspan fill="#e2e8f0">linux</tspan></text>
+      <text x="22" y="108" fill="#4ade80">$ <tspan fill="#e2e8f0">compare</tspan></text>
+      <text x="22" y="144" fill="#4ade80">$ <tspan fill="#e2e8f0">encrypt</tspan> <tspan fill="#60a5fa">▌</tspan></text>
+    </g>
+  </g>
+</svg>
